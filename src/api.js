@@ -1,6 +1,7 @@
-const API_URL = "http://localhost:8000/api/products";
-const CATEGORIES_URL = "http://localhost:8000/api/categories";
-const USERS_URL = "http://localhost:8000/api/users";
+const BASE_URL = import.meta.env.VITE_API_URL;
+
+const CATEGORIES_URL = `${BASE_URL}/api/categories`;
+const USERS_URL = `${BASE_URL}/api/users`;
 
 export const fetchProducts = async (
   search = "",
