@@ -1,5 +1,6 @@
 const BASE_URL = import.meta.env.VITE_API_URL;
 
+const API_URL = `${BASE_URL}/api/products`;
 const CATEGORIES_URL = `${BASE_URL}/api/categories`;
 const USERS_URL = `${BASE_URL}/api/users`;
 
